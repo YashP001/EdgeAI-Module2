@@ -115,8 +115,8 @@ def main():
             meta['ram_crc']=board.crc(args.store)
             assert meta['ram_crc']['n']==len(payload) and meta['ram_crc']['crc']==expected_crc
             if args.pause_before_save:
-                input('Explain the summary and RAM/flash distinction. Press Enter to issue SAVE: ')
-            print('Issuing SAVE to flash...',flush=True)
+                input('SAVE READY > ')
+            print('SAVE IN PROGRESS',flush=True)
             meta['save_response']=board.save()
             if args.show_summary: print('ACTUAL SAVE RESPONSE: '+json.dumps(meta['save_response']),flush=True)
             assert meta['save_response']['n']==len(payload) and meta['save_response']['crc']==expected_crc

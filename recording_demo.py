@@ -34,7 +34,7 @@ def main():
         print('Sequence: info -> all clips -> actual summary -> SAVE -> physical unplug/replug -> flash dump/CRC -> open dataset')
         print('Every member appears/speaks. Record externally in one continuous 5-8 minute take.')
         return
-    input('Start your continuous recording with the board and team visible. Press Enter when recording is rolling: ')
+    input('SESSION READY > ')
     started=time.monotonic()
     output=ROOT/'results/video_demo_runs'/datetime.now().strftime('%Y%m%d_%H%M%S')
     output.mkdir(parents=True)
@@ -53,14 +53,14 @@ def main():
         return board
     board=None
     try:
-        event('1. INFO: show the connected board, PSRAM and filesystem')
+        event('INFO')
         board=connect(args.port)
         if not board.ping(): raise RuntimeError('No PONG; check port/cable and close Serial Monitor')
         record['info_before']=board.info(); print(json.dumps(record['info_before'],indent=2),flush=True)
         assert record['info_before']['psram_size']>=4608000 and record['info_before']['fs_total']>4608000
         board.close(); board=None
-        input('Priyanshi: explain setup and memory. All four members introduce themselves. Press Enter to stream: ')
-        event('2. STREAM all 144 Team 4 clips, speed=1 (real time)')
+        input('STREAM READY > ')
+        event('STREAM: team=4 clips=144 speed=1 (real time)')
         before=set((ROOT/'results/datasets').glob('video_demo_*'))
         subprocess.run([sys.executable,'-u',str(ROOT/'capture_dataset.py'),'--port',args.port,'--interface','uart',
                         '--tag','video_demo','--store','psram','--save','--show-summary','--pause-before-save'],cwd=ROOT,check=True)
@@ -70,23 +70,22 @@ def main():
         assert meta['completed'] and meta['board']['features']==7199
         record['capture']=str(capture.relative_to(ROOT)); record['board_summary']=meta['board']
         record['save_response']=meta['save_response']
-        event('3-4. Actual summary and SAVE completed; keep recording')
+        event('SAVE VERIFIED')
         payload=pack(np.concatenate([get_clip(4,c,16000,antialias=True) for c,_ in clip_list(4)]))
         expected=zlib.crc32(payload)&0xffffffff
         assert meta['save_response']['crc']==expected
-        input('Camera on board. Press Enter immediately BEFORE physically unplugging ALL power: ')
-        event('5. About to unplug - actual video timestamp must be read from footage')
-        print('UNPLUG NOW. Show LED off. Wait at least five seconds, then reconnect only COM/UART.',flush=True)
-        input('After the physical unplug/replug is visible and complete, press Enter: ')
-        event('5. Team reports physical reconnect completed')
-        port=input(f'UART port after reconnect [{args.port}]: ').strip() or args.port
+        input('POWER CYCLE READY > ')
+        event('POWER CYCLE START')
+        input('RECONNECT READY > ')
+        event('PHYSICAL RECONNECT ACKNOWLEDGED')
+        port=input(f'UART PORT [{args.port}] > ').strip() or args.port
         board=connect(port)
         assert board.ping()
         record['info_after']=board.info(); print('INFO AFTER PHYSICAL POWER CYCLE:',flush=True)
         print(json.dumps(record['info_after'],indent=2),flush=True)
         assert record['info_after']['stored']==0 and record['info_after']['where']=='none'
         record['ram_crc_after']=board.crc('psram'); assert record['ram_crc_after']['n']==0
-        event('6. dump("flash") and compare against what was sent')
+        event('dump("flash")')
         crc=board.crc('flash'); print('FLASH CRC:',json.dumps(crc),'EXPECTED HEX:',f'{expected:08x}',flush=True)
         assert crc['n']==len(payload) and crc['crc']==expected
         dumped=board.dump('flash')
@@ -94,7 +93,7 @@ def main():
         record['flash_crc']=crc; record['flash_sha256']=hashlib.sha256(dumped).hexdigest()
         print(f'EXACT BYTE MATCH: {len(dumped)} bytes, CRC {expected:08x}. RAM recording cleared.',flush=True)
         board.close(); board=None
-        event('7. Open the ACTUAL dataset file and show loss counts / frames per class')
+        event('DATASET VALIDATION')
         with np.load(capture/'dataset.npz') as data:
             per_class={label:int(np.sum(data['label']==i)) for i,label in enumerate(CLASSES)}
             assert len(data['features'])==7199 and all(n==1176 for n in per_class.values())
@@ -112,11 +111,9 @@ def main():
             print('DATASET:',capture/'dataset.npz',flush=True)
             print('SHAPE:',data['features'].shape,'FRAMES PER CLASS:',json.dumps(per_class),flush=True)
             print('ACTUAL FORM NUMBERS:',json.dumps(record['form_numbers'],indent=2),flush=True)
-        print('Yash Purwar: explain zero loss, 143 preserved ambiguous rows and original sample positions.',flush=True)
-        input('Complete the explanation; keep the take between 5 and 8 minutes. Press Enter to finish the console run: ')
-        record['passed']=True; event('DEMO CHECKS PASSED - keep actual video and verify its duration and link')
+        input('SESSION COMPLETE > ')
+        record['passed']=True; event('HARDWARE CHECKS PASSED')
         print('Evidence:',output/'run.json',flush=True)
-        print('This script did not record a video, check who appeared, or verify Drive sharing.',flush=True)
     except Exception as exc:
         record['error']=repr(exc); save(); raise
     finally:

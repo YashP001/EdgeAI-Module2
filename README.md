@@ -116,6 +116,8 @@ Start your screen/camera recording first, then run:
 
 The first command prints the plan. The second guides the board run: INFO, all 144 clips, the actual summary, SAVE, manual unplug/replug, flash dump and CRC comparison, then opening the new dataset. It saves the run's numbers but does not record the screen or camera. Rehearse it before the final take.
 
+The live terminal uses short stage labels rather than presenter instructions. Enter advances `SESSION READY`, `STREAM READY`, `SAVE READY` and `POWER CYCLE READY`. At `RECONNECT READY`, first complete the physical unplug, five-second power-off and reconnect, then press Enter. Accept the displayed UART port or enter its new name. `SESSION COMPLETE` waits while the team explains the dataset. The speaking order is kept in the team's separate recording guide, with Priyanshi closing the demonstration.
+
 Our speaking plan and earlier form values are in a separate PDF shared with the team. After recording, read the unplug/replug timestamp from the finished video. Set the Drive link to **Anyone with the link - Viewer** and check that it plays in a signed-out private window. Use the new run's form values from `results/video_demo_runs/TIMESTAMP/run.json` if they differ from the earlier measurements.
 
 Submit through the [Google Form](https://forms.gle/UTSCCgQUQ5FMHdqT6) using a college Google account. Submit once per team, or edit the existing response. The form has not been submitted through this project setup.
