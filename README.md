@@ -6,7 +6,7 @@ This is our work on sending audio from a laptop to an ESP32-S3, saving it on the
 
 We used all 144 clips assigned to Team 4: 24 each for `on`, `off`, `stop`, `go`, other words and silence. The original audio generator and speech pool are unchanged.
 
-[Report](team_04_module2_report.pdf) · [Data card](data_card.md) · [Video plan](VIDEO_SUBMISSION_PLAN.md) · [Form numbers](SUBMISSION_NUMBERS.md)
+[Report](team_04_module2_report.pdf) · [Data card](data_card.md) · [Video plan](https://github.com/YashP001/EdgeAI-Module2/blob/main/VIDEO_SUBMISSION_PLAN.md) · [Form numbers](https://github.com/YashP001/EdgeAI-Module2/blob/main/SUBMISSION_NUMBERS.md)
 
 ## Our final setup
 
@@ -114,7 +114,7 @@ Start your screen/camera recording first, then run:
 
 The first command prints the plan. The second guides the board run: INFO, all 144 clips, the actual summary, SAVE, manual unplug/replug, flash dump and CRC comparison, then opening the new dataset. It saves the run's numbers but does not record the screen or camera. Rehearse it before the final take.
 
-The [video plan](VIDEO_SUBMISSION_PLAN.md) has a speaking order for all four members. After recording, read the unplug/replug timestamp from the finished video. Set the Drive link to **Anyone with the link - Viewer** and check that it plays in a signed-out private window. Use the new run's form values if they differ from the earlier measurements in [SUBMISSION_NUMBERS.md](SUBMISSION_NUMBERS.md).
+The [video plan](https://github.com/YashP001/EdgeAI-Module2/blob/main/VIDEO_SUBMISSION_PLAN.md) has a speaking order for all four members. After recording, read the unplug/replug timestamp from the finished video. Set the Drive link to **Anyone with the link - Viewer** and check that it plays in a signed-out private window. Use the new run's form values if they differ from the earlier measurements in [SUBMISSION_NUMBERS.md](https://github.com/YashP001/EdgeAI-Module2/blob/main/SUBMISSION_NUMBERS.md).
 
 Submit through the [Google Form](https://forms.gle/UTSCCgQUQ5FMHdqT6) using a college Google account. Submit once per team, or edit the existing response. The form has not been submitted through this project setup.
 
