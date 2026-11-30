@@ -1,0 +1,25 @@
+[
+  {
+    "port": "COM5",
+    "baud": 921600,
+    "ping": true,
+    "info": {
+      "cpu_mhz": 240,
+      "heap_free": 259804,
+      "heap_largest": 208884,
+      "psram_size": 0,
+      "psram_free": 0,
+      "psram_largest": 0,
+      "flash_chip": 16777216,
+      "fs_total": 1441792,
+      "fs_used": 8192,
+      "stored": 0,
+      "where": "none"
+    }
+  },
+  {
+    "port": "COM6",
+    "baud": 921600,
+    "error": "SerialException: Cannot configure port, something went wrong. Original message: PermissionError(13, 'A device attached to the system is not functioning.', None, 31)"
+  }
+]

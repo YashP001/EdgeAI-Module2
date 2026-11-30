@@ -1,0 +1,72 @@
+{
+  "settings": {
+    "port": "COM5",
+    "baud": 921600,
+    "tag": "fft_usb_mfcc13",
+    "seconds": 10,
+    "speed": 1.0,
+    "win": 400,
+    "hop": 160,
+    "mfcc": 13,
+    "no_features": false
+  },
+  "team": 4,
+  "fs": 16000,
+  "fmt": "i16",
+  "scale": 1.0,
+  "nfft": 512,
+  "mels": 40,
+  "features_header_sha256": "f18adb350a123014135fe8cf2d46e5a2ba211eed2b40f8bef691d364e39cbeee",
+  "wall_seconds": 10.065215499998885,
+  "expected_features": 998,
+  "lost_features": 0,
+  "bad_crc_back": 0,
+  "packets_sent": 500,
+  "bytes_sent": 320000,
+  "send_seconds": 10.002229599998827,
+  "audio_seconds": 10.0,
+  "board": {
+    "why": "end",
+    "frames_ok": 501,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 0,
+    "dup": 0,
+    "samples": 160000,
+    "stored": 0,
+    "where": "none",
+    "store_full": 0,
+    "features": 998,
+    "max_us": 1832,
+    "avg_us": 1651,
+    "uart_errors": 0,
+    "ms": 9984
+  },
+  "ready": {
+    "fs": 16000,
+    "fmt": "i16",
+    "win": 400,
+    "hop": 160,
+    "nfft": 512,
+    "out": 13,
+    "feat": 1,
+    "store": "none",
+    "cap": 0
+  },
+  "zero_transport_loss": true,
+  "alignment_caution": "Numeric errors are evidence of algorithm accuracy only if transport is loss-free; starter indices compress gaps.",
+  "max_abs_difference": 0.00010269144053154378,
+  "mean_abs_difference": 6.385162614062667e-06,
+  "compute_us_percentiles": [
+    1643.0,
+    1649.0,
+    1660.15,
+    1832.0
+  ],
+  "lag_s_percentiles": [
+    0.011786700000811834,
+    0.02023075000033714,
+    0.02228748500074289,
+    0.03152419999969425
+  ]
+}

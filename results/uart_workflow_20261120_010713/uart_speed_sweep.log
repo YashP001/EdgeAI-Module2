@@ -1,0 +1,7 @@
+features_off: speed 1, all 3 trials pass = True
+features_off: speed 2, all 3 trials pass = True
+features_off: speed 4, all 3 trials pass = False
+features_on: speed 1, all 3 trials pass = True
+features_on: speed 2, all 3 trials pass = True
+features_on: speed 4, all 3 trials pass = False
+RATE_SWEEP_COMPLETE {'features_off': 2, 'features_on': 2} E:\Edgeainew\Assignment2\edge_ai_assignment2\results\mission3\rates_uart_20261120_010833

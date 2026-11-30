@@ -1,0 +1,13 @@
+{
+  "ports": [
+    {
+      "port": "COM3",
+      "description": "Standard Serial over Bluetooth link (COM3)"
+    },
+    {
+      "port": "COM4",
+      "description": "Standard Serial over Bluetooth link (COM4)"
+    }
+  ],
+  "result": "Only Bluetooth ports detected; native USB packet-size test not started."
+}

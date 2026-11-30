@@ -1,0 +1,91 @@
+{
+  "team": 4,
+  "settings": {
+    "port": "COM5",
+    "baud": 921600,
+    "tag": "loss_edges",
+    "fs": 16000,
+    "fmt": "i16",
+    "scale": 1.0,
+    "unfiltered": false,
+    "seconds": 6,
+    "speed": 1.0,
+    "skip": [
+      0,
+      299
+    ],
+    "store": "none",
+    "save": false
+  },
+  "fs": 16000,
+  "win": 480,
+  "hop": 320,
+  "nfft": 512,
+  "mels": 40,
+  "transmitted_samples": 96000,
+  "expected_packets": 300,
+  "expected_clean_features": 299,
+  "expected_features_after_intentional_loss": 297,
+  "intentional_missing_sample_ranges": [
+    [
+      0,
+      320
+    ],
+    [
+      95680,
+      96000
+    ]
+  ],
+  "straddle_policy": "Preserve all rows; label and clip_id = -1 for windows crossing any clip boundary; valid_label=False. Never use straddles for clip-level train/test statistics.",
+  "features_header_sha256": "a007014cf384e6c435f442023d9dc42e59aef01bd66683359420f82b930c0ec8",
+  "completed": true,
+  "wall_seconds": 6.049281999999948,
+  "expected_features": 299,
+  "lost_features": 2,
+  "bad_crc_back": 0,
+  "packets_sent": 298,
+  "bytes_sent": 192000,
+  "send_seconds": 6.000606600002357,
+  "audio_seconds": 6.0,
+  "board": {
+    "why": "end",
+    "frames_ok": 299,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 2,
+    "dup": 0,
+    "samples": 95360,
+    "stored": 0,
+    "where": "none",
+    "store_full": 0,
+    "features": 297,
+    "max_us": 1807,
+    "avg_us": 1620,
+    "uart_errors": 0,
+    "ms": 5960,
+    "timeline_samples": 96000
+  },
+  "ready": {
+    "fs": 16000,
+    "fmt": "i16",
+    "win": 480,
+    "hop": 320,
+    "nfft": 512,
+    "out": 40,
+    "feat": 1,
+    "store": "none",
+    "cap": 0
+  },
+  "max_same_quantised_difference": 0.00010010325628684313,
+  "mean_same_quantised_difference": 2.4536663506933147e-06,
+  "valid_frames_per_class": {
+    "on": 292,
+    "off": 0,
+    "stop": 0,
+    "go": 0,
+    "_unknown": 0,
+    "_silence": 0
+  },
+  "straddling_frames_preserved": 5,
+  "all_returned_frames_preserved": true
+}

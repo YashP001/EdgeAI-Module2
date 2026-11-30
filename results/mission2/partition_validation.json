@@ -1,0 +1,45 @@
+{
+  "flash_bytes": 16777216,
+  "partitions": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": 36864,
+      "size": 20480
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": 57344,
+      "size": 8192
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": 65536,
+      "size": 3145728
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": 3211264,
+      "size": 3145728
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": 6356992,
+      "size": 10420224
+    }
+  ],
+  "compiled_build_uses_custom_csv": true,
+  "compiled_firmware_bytes": 402352,
+  "firmware_fits_actual_3mib_application_slot": true,
+  "planned_recording_bytes_i16_16khz": 4608000,
+  "hardware_filesystem_capacity_verification": "pending upload"
+}

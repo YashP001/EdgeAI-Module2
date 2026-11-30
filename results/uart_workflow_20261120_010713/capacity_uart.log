@@ -1,0 +1,7 @@
+sram: allocation boundary 7 seconds fits; 8 seconds refused.
+psram: allocation boundary 258 seconds fits; 259 seconds refused.
+Recording 7 seconds in sram; repeated Team 4 clips if duration >144.
+sram: full boundary recording and exact byte readback PASS.
+Recording 258 seconds in psram; repeated Team 4 clips if duration >144.
+psram: full boundary recording and exact byte readback PASS.
+CAPACITY_PASS: E:\Edgeainew\Assignment2\edge_ai_assignment2\results\mission2\capacity_20261120_011534\capacity.json

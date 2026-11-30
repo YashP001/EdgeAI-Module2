@@ -1,0 +1,32 @@
+{
+  "port": "COM6",
+  "team_reported_physical_power_cycle": true,
+  "checked_at": "2026-11-20T01:59:05.740117+05:30",
+  "passed": true,
+  "info_after_cycle": {
+    "cpu_mhz": 240,
+    "heap_free": 296192,
+    "heap_largest": 241652,
+    "psram_size": 8388608,
+    "psram_free": 8342044,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 4628480,
+    "stored": 0,
+    "where": "none"
+  },
+  "ram_crc_after_cycle": {
+    "where": "psram",
+    "n": 0,
+    "crc": 0
+  },
+  "flash_crc_after_cycle": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 1458197278
+  },
+  "bytes": 4608000,
+  "sha256": "eaedeba1bc9c2286d2c9357e7262a57965c4cd0ec4d8115f8986c0cf04315f89",
+  "exact_byte_match": true
+}

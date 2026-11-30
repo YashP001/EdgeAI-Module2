@@ -1,0 +1,95 @@
+{
+  "team": 4,
+  "port": "COM5",
+  "fs": 16000,
+  "fmt": "i16",
+  "scale": 1.0,
+  "antialias": true,
+  "audio_seconds": 3.0,
+  "samples": 48000,
+  "bytes": 96000,
+  "crc": 3144255112,
+  "crc_hex": "bb698688",
+  "sha256": "bfb1d93487513952795a13ca59ae3c234b1214686e50c1b11bc24825a4a91888",
+  "clips": [
+    {
+      "clip_id": 0,
+      "label": "on"
+    },
+    {
+      "clip_id": 1,
+      "label": "on"
+    },
+    {
+      "clip_id": 2,
+      "label": "on"
+    }
+  ],
+  "features_enabled": false,
+  "store": "psram",
+  "speed": 1.0,
+  "samples_per_packet": 320,
+  "power_cycle_verified": false,
+  "capture_and_save_verified": true,
+  "info_before": {
+    "cpu_mhz": 240,
+    "heap_free": 291828,
+    "heap_largest": 237556,
+    "psram_size": 8388608,
+    "psram_free": 8350496,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 8192,
+    "stored": 0,
+    "where": "none"
+  },
+  "stream_wall_seconds": 3.0462904999985767,
+  "board_stream_summary": {
+    "why": "end",
+    "frames_ok": 151,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 0,
+    "dup": 0,
+    "samples": 48000,
+    "stored": 96000,
+    "where": "psram",
+    "store_full": 0,
+    "features": 0,
+    "max_us": 0,
+    "avg_us": 0,
+    "uart_errors": 0,
+    "ms": 2983
+  },
+  "packets_sent": 150,
+  "bad_crc_back": 0,
+  "psram_crc": {
+    "where": "psram",
+    "n": 96000,
+    "crc": 3144255112
+  },
+  "save_response": {
+    "n": 96000,
+    "us": 252820,
+    "crc": 3144255112
+  },
+  "flash_crc_before_power_cycle": {
+    "where": "flash",
+    "n": 96000,
+    "crc": 3144255112
+  },
+  "info_after_save": {
+    "cpu_mhz": 240,
+    "heap_free": 291504,
+    "heap_largest": 237556,
+    "psram_size": 8388608,
+    "psram_free": 8254236,
+    "psram_largest": 8126452,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 106496,
+    "stored": 96000,
+    "where": "psram"
+  }
+}

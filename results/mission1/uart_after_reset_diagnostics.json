@@ -1,0 +1,20 @@
+[
+  {
+    "port": "COM6",
+    "baud": 115200,
+    "configured": true,
+    "reply": "b''"
+  },
+  {
+    "port": "COM6",
+    "baud": 921600,
+    "configured": true,
+    "reply": "b''"
+  },
+  {
+    "port": "COM6",
+    "baud": 2000000,
+    "configured": true,
+    "reply": "b''"
+  }
+]

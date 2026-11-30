@@ -1,0 +1,30 @@
+{
+  "doorbell_board_starter/features.h": {
+    "original_sha256": "44c0719ce7e62f30577624dfb7ea06706123127d8aa123ca82d8325152cf07ba",
+    "current_sha256": "a007014cf384e6c435f442023d9dc42e59aef01bd66683359420f82b930c0ec8"
+  },
+  "doorbell_board_starter/doorbell_board_starter.ino": {
+    "original_sha256": "a3b20282c1bc47494865b0848d75404ffc5756285cb9e42c2ea4811ebe6b778d",
+    "current_sha256": "13abd63d678a293d17982138a41c374ee556879ae385de79db4b6e0c479de890"
+  },
+  "speech_pool.npz": {
+    "original_sha256": "d27b59fa8004c83b3567a58e38ec5a15268ab26007d6b2f22134d19c258b17b3",
+    "current_sha256": "d27b59fa8004c83b3567a58e38ec5a15268ab26007d6b2f22134d19c258b17b3"
+  },
+  "README.md": {
+    "original_sha256": "d83f6e5b6447faca861d573ab11e99b3be26740129315256db2fcdfd0cae9e74",
+    "current_sha256": "d83f6e5b6447faca861d573ab11e99b3be26740129315256db2fcdfd0cae9e74"
+  },
+  "team_audio.py": {
+    "original_sha256": "0f2e6abfbf9048aa2d0fd229834d2fdaef8e23c063bf213db79515efda264750",
+    "current_sha256": "0f2e6abfbf9048aa2d0fd229834d2fdaef8e23c063bf213db79515efda264750"
+  },
+  "board_link.py": {
+    "original_sha256": "2a1e044e8601ceb0345ae938d26151ce164901a1353f719277f9f02da5695858",
+    "current_sha256": "28f853227a261a45b1bdfb03b008a23934d2f9fa14e43548afaf2ff1eb49fe22"
+  },
+  "TEAMS.csv": {
+    "original_sha256": "f973f1de16bcac76c8f1926a5b28e0cbdc6e9172615e21a975ceac4ce1015ae7",
+    "current_sha256": "f973f1de16bcac76c8f1926a5b28e0cbdc6e9172615e21a975ceac4ce1015ae7"
+  }
+}

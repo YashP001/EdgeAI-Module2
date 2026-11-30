@@ -1,0 +1,78 @@
+{
+  "port": "COM6",
+  "steps": [
+    {
+      "label": "fft_25ms",
+      "returncode": 0
+    },
+    {
+      "label": "fft_mfcc13",
+      "returncode": 0
+    },
+    {
+      "label": "upload_original_dft",
+      "returncode": 0
+    },
+    {
+      "label": "starter_uart",
+      "returncode": 0
+    },
+    {
+      "label": "restore_final_firmware",
+      "returncode": 0
+    },
+    {
+      "label": "uart_speed_sweep",
+      "returncode": 0
+    },
+    {
+      "label": "gap_event_smoke",
+      "returncode": 0
+    },
+    {
+      "label": "full_deliberate_loss",
+      "returncode": 0
+    },
+    {
+      "label": "int8_scale1",
+      "returncode": 0
+    },
+    {
+      "label": "int8_scale_half",
+      "returncode": 0
+    },
+    {
+      "label": "8k_unfiltered",
+      "returncode": 0
+    },
+    {
+      "label": "capacity_uart",
+      "returncode": 0
+    },
+    {
+      "label": "baseline_uart",
+      "returncode": 0
+    },
+    {
+      "label": "final_flash_readback",
+      "returncode": 0
+    },
+    {
+      "label": "domain_shift",
+      "returncode": 0
+    },
+    {
+      "label": "mission2_record",
+      "returncode": 0
+    },
+    {
+      "label": "mission3_record",
+      "returncode": 0
+    },
+    {
+      "label": "dataset_records",
+      "returncode": 0
+    }
+  ],
+  "complete": true
+}

@@ -1,0 +1,45 @@
+{
+  "team": 4,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.0",
+  "numpy": "2.2.6",
+  "ports": [
+    {
+      "device": "COM3",
+      "description": "Standard Serial over Bluetooth link (COM3)"
+    },
+    {
+      "device": "COM4",
+      "description": "Standard Serial over Bluetooth link (COM4)"
+    },
+    {
+      "device": "COM6",
+      "description": "USB-Enhanced-SERIAL CH343 (COM6)"
+    }
+  ],
+  "arguments": {
+    "phase": "smoke",
+    "interface": "uart",
+    "usb": "COM5",
+    "uart": "COM6",
+    "seconds": 3,
+    "repeats": 3
+  },
+  "measurement_note": "Wall time includes STREAM setup and waiting for the board summary. Board ms uses integer milliseconds. Host send_seconds alone can overstate receipt throughput.",
+  "realtime_criterion": "Zero loss and wall_seconds <= audio_seconds * 1.05 + 0.15; a short-run test, not a 144-second guarantee.",
+  "initial_info": {
+    "UART": {
+      "cpu_mhz": 240,
+      "heap_free": 259804,
+      "heap_largest": 208884,
+      "psram_size": 0,
+      "psram_free": 0,
+      "psram_largest": 0,
+      "flash_chip": 16777216,
+      "fs_total": 1441792,
+      "fs_used": 8192,
+      "stored": 0,
+      "where": "none"
+    }
+  }
+}

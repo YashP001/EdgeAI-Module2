@@ -1,0 +1,510 @@
+{
+  "team": 4,
+  "fs": 16000,
+  "fmt": "i16",
+  "scale": 1.0,
+  "features": false,
+  "win": 480,
+  "hop": 320,
+  "nfft": 512,
+  "mels": 40,
+  "resolution": "whole seconds; not an exact byte maximum",
+  "trials": [
+    {
+      "where": "sram",
+      "requested_seconds": 9,
+      "requested_bytes": 288000,
+      "allocated": false,
+      "error": "ERR alloc sram want=288000 largest=245748"
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 4,
+      "requested_bytes": 128000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 6,
+      "requested_bytes": 192000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 7,
+      "requested_bytes": 224000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 8,
+      "requested_bytes": 256000,
+      "allocated": false,
+      "error": "ERR alloc sram want=256000 largest=245748"
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 7,
+      "requested_bytes": 224000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 8,
+      "requested_bytes": 256000,
+      "allocated": false,
+      "error": "ERR alloc sram want=256000 largest=245748"
+    },
+    {
+      "where": "sram",
+      "requested_seconds": 7,
+      "requested_bytes": 224000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 260,
+      "requested_bytes": 8320000,
+      "allocated": false,
+      "error": "ERR alloc psram want=8320000 largest=8257524"
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 130,
+      "requested_bytes": 4160000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 195,
+      "requested_bytes": 6240000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 227,
+      "requested_bytes": 7264000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 243,
+      "requested_bytes": 7776000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 251,
+      "requested_bytes": 8032000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 255,
+      "requested_bytes": 8160000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 257,
+      "requested_bytes": 8224000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 258,
+      "requested_bytes": 8256000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 232
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 259,
+      "requested_bytes": 8288000,
+      "allocated": false,
+      "error": "ERR alloc psram want=8288000 largest=8257524"
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 258,
+      "requested_bytes": 8256000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 259,
+      "requested_bytes": 8288000,
+      "allocated": false,
+      "error": "ERR alloc psram want=8288000 largest=8257524"
+    },
+    {
+      "where": "psram",
+      "requested_seconds": 258,
+      "requested_bytes": 8256000,
+      "allocated": true,
+      "summary": {
+        "why": "end",
+        "frames_ok": 14,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4000,
+        "stored": 8000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 231
+      }
+    }
+  ],
+  "captures": {
+    "sram": {
+      "seconds": 7,
+      "bytes": 224000,
+      "repeats_corpus": false,
+      "wall_seconds": 7.049675500002195,
+      "summary": {
+        "why": "end",
+        "frames_ok": 351,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 112000,
+        "stored": 224000,
+        "where": "sram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 6982
+      },
+      "crc": 3221118157,
+      "verified": true,
+      "measured_crc": {
+        "where": "sram",
+        "n": 224000,
+        "crc": 3221118157
+      },
+      "recording_crc_verified": true
+    },
+    "psram": {
+      "seconds": 258,
+      "bytes": 8256000,
+      "repeats_corpus": true,
+      "wall_seconds": 258.05317430000287,
+      "summary": {
+        "why": "end",
+        "frames_ok": 12901,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 4128000,
+        "stored": 8256000,
+        "where": "psram",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 257989
+      },
+      "crc": 3802027194,
+      "verified": false,
+      "measured_crc": {
+        "where": "psram",
+        "n": 8256000,
+        "crc": 3802027194
+      },
+      "recording_crc_verified": true
+    }
+  },
+  "requested_windows_rx_queue": 16777216,
+  "info_before": {
+    "cpu_mhz": 240,
+    "heap_free": 300020,
+    "heap_largest": 245748,
+    "psram_size": 8388608,
+    "psram_free": 8350496,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 4628480,
+    "stored": 0,
+    "where": "none"
+  },
+  "flash_before": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 1458197278
+  },
+  "whole_second_allocation_limits": {
+    "sram": 7,
+    "psram": 258
+  },
+  "error": "TimeoutError('got 8252922 of 8256000 bytes')",
+  "readback_retry": {
+    "info": {
+      "cpu_mhz": 240,
+      "heap_free": 300020,
+      "heap_largest": 245748,
+      "psram_size": 8388608,
+      "psram_free": 8350496,
+      "psram_largest": 8257524,
+      "flash_chip": 16777216,
+      "fs_total": 10420224,
+      "fs_used": 4628480,
+      "stored": 0,
+      "where": "none"
+    },
+    "crc": {
+      "where": "psram",
+      "n": 0,
+      "crc": 0
+    },
+    "error": "AssertionError()"
+  }
+}

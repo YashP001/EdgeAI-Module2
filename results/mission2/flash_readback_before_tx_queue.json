@@ -1,0 +1,16 @@
+{
+  "info": {
+    "cpu_mhz": 240,
+    "heap_free": 296192,
+    "heap_largest": 241652,
+    "psram_size": 8388608,
+    "psram_free": 8342044,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 4628480,
+    "stored": 0,
+    "where": "none"
+  },
+  "error": "TimeoutError('no reply from the board (right port? right baud? sketch flashed?)')"
+}

@@ -1,0 +1,28 @@
+{
+  "port": "COM6",
+  "baud": 921600,
+  "info": {
+    "cpu_mhz": 240,
+    "heap_free": 295868,
+    "heap_largest": 241652,
+    "psram_size": 8388608,
+    "psram_free": 3623448,
+    "psram_largest": 3538932,
+    "flash_chip": 16777216,
+    "fs_total": 10420224,
+    "fs_used": 4628480,
+    "stored": 4608000,
+    "where": "psram"
+  },
+  "crc": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 1458197278
+  },
+  "readback_seconds": 59.90635320000001,
+  "bytes": 4608000,
+  "sha256": "eaedeba1bc9c2286d2c9357e7262a57965c4cd0ec4d8115f8986c0cf04315f89",
+  "exact_match": true,
+  "method": "Bounded READ requests with per-chunk and whole-recording CRC",
+  "new_physical_power_cycle": false
+}

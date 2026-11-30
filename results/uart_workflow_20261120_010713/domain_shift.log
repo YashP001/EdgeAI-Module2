@@ -1,0 +1,4 @@
+8k_unfiltered: laptop 26/48, board 10/48; mean |difference| 8.019008 dB
+baseline: laptop 29/48, board 29/48; mean |difference| 0.004700 dB
+int8_scale1: laptop 29/48, board 28/48; mean |difference| 1.444593 dB
+int8_scale_half: laptop 29/48, board 31/48; mean |difference| 0.752397 dB

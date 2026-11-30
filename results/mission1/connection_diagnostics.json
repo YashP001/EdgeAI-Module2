@@ -1,0 +1,23 @@
+[
+  {
+    "port": "COM6",
+    "baud": 921600,
+    "dtr": false,
+    "rts": false,
+    "reply": "b''"
+  },
+  {
+    "port": "COM6",
+    "baud": 115200,
+    "dtr": false,
+    "rts": false,
+    "reply": "b''"
+  },
+  {
+    "port": "COM6",
+    "baud": 2000000,
+    "dtr": false,
+    "rts": false,
+    "reply": "b''"
+  }
+]

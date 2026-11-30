@@ -1,0 +1,17 @@
+{
+  "fqbn": "esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,PSRAM=opi,FlashSize=16M,PartitionScheme=custom",
+  "board_package": "3.3.5",
+  "compiled": true,
+  "uploaded": true,
+  "upload_log": "results/mission2/upload_16m_profile.log",
+  "hardware_memory_check": "results/mission2/verified_memory_16m_profile.json",
+  "compiler_reported_program_bytes": 403759,
+  "static_globals_bytes": 35960,
+  "application_slot_bytes": 3145728,
+  "note": "The Custom menu reports a 16 MiB upload maximum, but the actual CSV application slots are 3 MiB. The generated binary was independently checked to fit.",
+  "latest_build": "build/mission4",
+  "latest_compile_log": "results/mission3/compile_tx_queue.log",
+  "latest_upload_log": "results/mission3/upload_tx_queue.log",
+  "native_readback_status": "Failed; short native USB responses retained as measured limitations.",
+  "uart_readback_status": "PASS: all 4608000 bytes, per-range and full CRC, exact equality; final measured readback 59.906 s."
+}

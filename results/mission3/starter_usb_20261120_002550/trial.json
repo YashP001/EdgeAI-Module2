@@ -1,0 +1,56 @@
+{
+  "settings": {
+    "port": "COM5",
+    "baud": 921600,
+    "tag": "starter_usb",
+    "seconds": 10,
+    "speed": 1.0,
+    "win": 480,
+    "hop": 320,
+    "mfcc": 0,
+    "no_features": false
+  },
+  "team": 4,
+  "fs": 16000,
+  "fmt": "i16",
+  "scale": 1.0,
+  "nfft": 512,
+  "mels": 40,
+  "features_header_sha256": "44c0719ce7e62f30577624dfb7ea06706123127d8aa123ca82d8325152cf07ba",
+  "wall_seconds": 30.061849199999415,
+  "expected_features": 499,
+  "lost_features": 483,
+  "bad_crc_back": 0,
+  "packets_sent": 500,
+  "bytes_sent": 320000,
+  "send_seconds": 10.002010700001847,
+  "audio_seconds": 10.0,
+  "board": null,
+  "ready": {
+    "fs": 16000,
+    "fmt": "i16",
+    "win": 480,
+    "hop": 320,
+    "nfft": 512,
+    "out": 40,
+    "feat": 1,
+    "store": "none",
+    "cap": 0
+  },
+  "zero_transport_loss": false,
+  "alignment_caution": "Numeric errors are evidence of algorithm accuracy only if transport is loss-free; starter indices compress gaps.",
+  "max_abs_difference": 0.006027010966136004,
+  "mean_abs_difference": 0.00015913418392127305,
+  "compute_us_percentiles": [
+    1855583.0,
+    1855593.5,
+    1880512.0,
+    1910665.0
+  ],
+  "lag_s_percentiles": [
+    1.9253596000016842,
+    15.772031450002032,
+    28.176064950000182,
+    29.55431309999767
+  ]
+}

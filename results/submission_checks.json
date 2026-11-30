@@ -1,0 +1,15 @@
+{
+  "checks": {
+    "uart_workflow_complete": true,
+    "all_four_domain_settings": true,
+    "full_clean_uart_baseline": true,
+    "full_loss_exact_packets": true,
+    "capacity_full_byte_readback": true,
+    "team_reflection_present": true,
+    "final_physical_cycle": true,
+    "protected_audio_unchanged": true
+  },
+  "technical_checks_passed": true,
+  "baseline_capture": "results/datasets/baseline_20261120_011855/capture.json",
+  "note": "PDF visual verification and archive audit are additional final checks. Instructor submission mechanism has not yet been announced."
+}
