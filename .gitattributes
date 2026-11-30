@@ -1,0 +1,8 @@
+team_audio.py -text
+speech_pool.npz -text
+INSTRUCTOR_README.md -text
+TEAMS.csv -text
+reference/** -text
+*.npz binary
+*.bin binary
+*.pdf binary
