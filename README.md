@@ -87,6 +87,8 @@ py -m venv .venv
 
 `COM6` was our UART port. Replace it if your laptop assigns a different number, and close Arduino Serial Monitor before running Python. Keep `speech_pool.npz` in the same folder as `team_audio.py`.
 
+During the 30 November rehearsal, SAVE timed out after a clean capture. We changed the Python client to wait for flash saving without changing the active serial-port settings. A fresh 144-clip test then saved all 4,608,000 bytes with CRC `56ea531e`; SAVE took about 37 seconds. Wait for the SAVE response before unplugging. The fix needs no firmware upload.
+
 For a clean capture and SAVE:
 
 ```powershell

@@ -93,14 +93,29 @@ class Board:
         time.sleep(0.05)
         self.ser.reset_input_buffer()
 
-    def save(self) -> dict:
-        """Copy the last stored stream to flash, so it survives a power cut."""
-        old = self.ser.timeout
-        self.ser.timeout = max(old, 60)
-        try:
-            rep = self.cmd("SAVE")
-        finally:
-            self.ser.timeout = old
+    def save(self, timeout: float = 120.0) -> dict:
+        """Copy RAM to flash without reconfiguring the active serial port.
+
+        On Windows, assigning serial.timeout also reapplies the device control
+        state. Leave it unchanged, as for bounded READ transfers, and allow
+        several reads for a slow flash write instead. Never resend SAVE merely
+        because one read times out: the board may still be writing.
+        """
+        if self.ser.timeout is None or self.ser.timeout <= 0:
+            raise ValueError("SAVE requires a finite positive serial read timeout")
+        if timeout <= 0:
+            raise ValueError("SAVE timeout must be positive")
+        self.ser.write(b"SAVE\n")
+        deadline = time.monotonic() + timeout
+        pending = bytearray()
+        while time.monotonic() < deadline:
+            pending.extend(self.ser.readline())
+            if pending.endswith(b"\n"):
+                break
+        else:
+            raise TimeoutError(f"SAVE did not return a complete reply within {timeout:g}s; "
+                               "keep the board powered and check its connection before retrying")
+        rep = pending.decode(errors="replace").strip()
         if not rep.startswith("OK"):
             raise RuntimeError(rep)
         return _kv(rep)
